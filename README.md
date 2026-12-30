@@ -125,7 +125,7 @@ Before running the application, ensure you have the following installed:
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/ujwal2233/journalApp.git
+   git clone https://github.com/Pranay-SK/journalApp.git
    cd journalApp
    ```
 
@@ -564,16 +564,18 @@ This project is open source and available under the MIT License. See `LICENSE` f
 
 ## Author
 
-**Ujwal** — [GitHub Profile](https://github.com/ujwal2233)
+**Pranay Khairnar** — [GitHub Profile](https://github.com/Pranay-SK)
 
 ## Support
 
 For issues, questions, or suggestions:
-- 📝 [Open an Issue](https://github.com/ujwal2233/journalApp/issues)
-- 💬 [Discussions](https://github.com/ujwal2233/journalApp/discussions)
+- 📝 [Open an Issue](https://github.com/Pranay-SK/journalApp/issues)
+- 💬 [Discussions](https://github.com/Pranay-SK/journalApp/discussions)
 
 ---
 
 **Happy Journaling! 📔✨**
 
 *Last updated: December 28, 2025*
+#   J o u r n a l A p p  
+ 
